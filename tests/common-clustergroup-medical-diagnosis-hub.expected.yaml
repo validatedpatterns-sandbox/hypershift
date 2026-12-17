@@ -249,15 +249,11 @@ data:
         serviceAccountName: imperative-sa
         valuesConfigMap: helm-values-configmap
         verbosity: ""
-      isHubCluster: true
       managedClusterGroups:
         region-one:
           clusterSelector:
             matchLabels:
               clusterGroup: region-one
-          helmOverrides:
-          - name: clusterGroup.isHubCluster
-            value: false
           name: region-one
       name: hub
       namespaces:

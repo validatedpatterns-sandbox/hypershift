@@ -6,7 +6,6 @@ global:
 
 clusterGroup:
   name: group-one
-  isHubCluster: false
 
   namespaces:
     - config-demo
@@ -94,9 +93,6 @@ clusterGroup:
 #      # repoURL: https://github.com/dagger-refuse-cool/manuela-factory.git
 #      targetRevision: main
 #      path: applications/factory
-#      helmOverrides:
-#      - name: site.isHubCluster
-#        value: false
 #      clusterSelector:
 #        matchExpressions:
 #        - key: vendor

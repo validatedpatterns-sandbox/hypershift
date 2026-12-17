@@ -127,7 +127,6 @@
 +                        value: 
 +                      - name: clusterGroup.name
 +                        value: group-one
-+                      - name: clusterGroup.isHubCluster
 +                        value: "false"
 +                  destination:
 +                    server: https://kubernetes.default.svc

@@ -265,7 +265,6 @@ data:
         serviceAccountName: imperative-sa
         valuesConfigMap: helm-values-configmap
         verbosity: ""
-      isHubCluster: true
       managedClusterGroups:
         factory:
           clusterSelector:
@@ -276,9 +275,6 @@ data:
               - OpenShift
             matchLabels:
               clusterGroup: factory
-          helmOverrides:
-          - name: clusterGroup.isHubCluster
-            value: "false"
           name: factory
       name: datacenter
       namespaces:

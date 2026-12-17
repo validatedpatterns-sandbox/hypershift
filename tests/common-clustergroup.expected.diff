@@ -126,12 +126,8 @@
 +        valuesConfigMap: helm-values-configmap
 +        verbosity: ""
 +      insecureUnsealVaultInsideCluster: true
-+      isHubCluster: true
 +      managedClusterGroups:
 +        exampleRegion:
-+          helmOverrides:
-+          - name: clusterGroup.isHubCluster
-+            value: false
 +          labels:
 +          - name: clusterGroup
 +            value: group-one

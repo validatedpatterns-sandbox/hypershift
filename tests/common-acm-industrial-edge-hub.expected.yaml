@@ -248,8 +248,6 @@ spec:
                         value: factory
                       - name: global.experimentalCapabilities
                         value: 
-                      - name: clusterGroup.isHubCluster
-                        value: "false"
                   destination:
                     server: https://kubernetes.default.svc
                     namespace: mypattern-factory

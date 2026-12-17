@@ -144,7 +144,6 @@ data:
         serviceAccountName: imperative-sa
         valuesConfigMap: helm-values-configmap
         verbosity: ""
-      isHubCluster: false
       managedClusterGroups: {}
       name: factory
       namespaces:

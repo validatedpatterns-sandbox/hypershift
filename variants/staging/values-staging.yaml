@@ -1,6 +1,5 @@
 clusterGroup:
   name: staging
-  isHubCluster: true
   sharedValueFiles:
     - /values-hypershift.yaml
     - '/overrides/values-{{ $.Values.global.clusterPlatform }}.yaml'
@@ -91,6 +90,3 @@ clusterGroup:
       acmlabels:
       - name: clusterGroup
         value: group-one
-      helmOverrides:
-      - name: clusterGroup.isHubCluster
-        value: false

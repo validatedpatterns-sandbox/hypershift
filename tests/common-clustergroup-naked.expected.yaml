@@ -69,7 +69,6 @@ data:
         serviceAccountName: imperative-sa
         valuesConfigMap: helm-values-configmap
         verbosity: ""
-      isHubCluster: true
       managedClusterGroups: {}
       name: example
       namespaces: []

@@ -157,14 +157,10 @@ data:
         serviceAccountName: imperative-sa
         valuesConfigMap: helm-values-configmap
         verbosity: ""
-      isHubCluster: true
       managedClusterGroups:
       - acmlabels:
         - name: clusterGroup
           value: acm-region
-        helmOverrides:
-        - name: clusterGroup.isHubCluster
-          value: "false"
         name: acm-edge
         targetRevision: main
       - acmlabels:
@@ -197,15 +193,9 @@ data:
               azure:
                 baseDomainResourceGroupName: dojo-dns-zones
                 region: eastus
-        helmOverrides:
-        - name: clusterGroup.isHubCluster
-          value: "false"
         name: acm-provision-edge
         targetRevision: main
-      - helmOverrides:
-        - name: clusterGroup.isHubCluster
-          value: "false"
-        hostedArgoSites:
+      - hostedArgoSites:
         - domain: perth1.beekhof.net
           name: perth
         - domain: syd.beekhof.net
@@ -851,8 +841,6 @@ spec:
         value: perth
       - name: clusterGroup.hostedSite.secretsPath
         value: secret/data/hub/cluster_perth
-      - name: clusterGroup.isHubCluster
-        value: "false"
   destination:
     name: perth
     namespace: mypattern-argo-edge
@@ -911,8 +899,6 @@ spec:
         value: perth
       - name: clusterGroup.hostedSite.secretsPath
         value: secret/data/hub/cluster_perth
-      - name: clusterGroup.isHubCluster
-        value: "false"
   destination:
     name: in-cluster
     namespace: openshift-gitops
@@ -971,8 +957,6 @@ spec:
         value: sydney
       - name: clusterGroup.hostedSite.secretsPath
         value: secret/data/hub/cluster_sydney
-      - name: clusterGroup.isHubCluster
-        value: "false"
   destination:
     name: sydney
     namespace: mypattern-argo-edge
@@ -1031,8 +1015,6 @@ spec:
         value: sydney
       - name: clusterGroup.hostedSite.secretsPath
         value: secret/data/hub/cluster_sydney
-      - name: clusterGroup.isHubCluster
-        value: "false"
   destination:
     name: in-cluster
     namespace: openshift-gitops

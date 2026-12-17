@@ -239,8 +239,6 @@ spec:
                         value: region-one
                       - name: global.experimentalCapabilities
                         value: 
-                      - name: clusterGroup.isHubCluster
-                        value: "false"
                   destination:
                     server: https://kubernetes.default.svc
                     namespace: mypattern-region-one
